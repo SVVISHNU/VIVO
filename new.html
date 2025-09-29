@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E Store</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        crossorigin="anonymous" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            font-family: "Roboto Condensed", sans-serif;
+        }
+
+        body {
+            width: 100%;
+            overflow-x: hidden;
+        }
+
+        .nav {
+            display: flex;
+            justify-content: space-evenly;
+            background-color: rgb(255, 255, 255);
+            padding: 10px;
+            width: 100%;
+            position: fixed;
+            z-index: 1;
+        }
+
+        .logo {
+            letter-spacing: 5px;
+            font-family: "Oswald", sans-serif;
+        }
+
+        .navcontent>ul {
+            display: flex;
+            list-style: none;
+            justify-content: space-between;
+            gap: 50px;
+            margin-top: 16px;
+
+        }
+
+        .navcontent>ul>li:hover {
+            color: rgb(116, 161, 161);
+            cursor: pointer;
+
+        }
+
+        .bar {
+            display: flex;
+            gap: 20px;
+        }
+
+        button {
+            border: none;
+            background: none;
+        }
+
+        .search {
+            border-radius: 50px;
+            text-align: center;
+        }
+
+        button:hover {
+            cursor: pointer;
+        }
+
+        img {
+            width: 100%;
+            cursor: pointer;
+
+
+        }
+
+        img:hover {
+
+            transform: scale(1.1);
+            transition: 0.8s;
+        }
+
+        .square {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 30px;
+        }
+
+        .one {
+            border: 2px solid silver;
+            padding: 30px;
+        }
+
+        .one>p {
+            font-weight: bolder;
+        }
+
+        .one:hover {
+            transform: scale(1.1);
+            transition: 0.8s;
+        }
+
+        .box {
+            width: 100%;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        .twohead {
+            width: 100%;
+            margin: 40px;
+            text-align: center;
+
+        }
+
+        .two {
+            display: flex;
+            gap: 40px;
+            width: 600px;
+            margin-left: 140px;
+            margin-top: 50px;
+        }
+
+        .sheet {
+            display: flex;
+            justify-content: center;
+
+        }
+
+        .sheet>div {
+            margin: 10px;
+            padding: 5px;
+            border: 2px solid silver;
+            text-align: center;
+            background-color: beige;
+        }
+
+        .sheet>div>img {
+            width: 300px;
+            height: 300px;
+        }
+
+        .sheet>div:hover {
+            transform: scale(1.1);
+            transition: 0.2s;
+        }
+
+        .total {
+            background-color: rgb(0, 23, 23);
+            color: white;
+            display: flex;
+            justify-content: space-around;
+            height: 650px;
+        }
+
+        ul>li:hover {
+            cursor: pointer;
+            color: aquamarine;
+        }
+
+        .clr {
+            margin-top: 50px;
+            display: flex;
+            gap: 30px;
+
+        }
+
+        .order {
+            margin-top: 30px;
+            width: 100%;
+
+
+        }
+
+        .order ul li,
+        a {
+            color: white;
+            list-style: none;
+            text-decoration: none;
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+
+        }
+
+        .li {
+            font-size: 13px;
+        }
+
+        .class {
+            margin-top: 50px;
+        }
+
+        .class ul li {
+            margin-top: 30px;
+            list-style: none;
+        }
+
+        .last {
+            display: flex;
+            justify-content: space-around;
+            background-color: rgb(0, 23, 23);
+            color: white;
+            padding-left: 50px;
+
+        }
+
+        .last:hover {
+            cursor: pointer;
+            color: aquamarine;
+        }
+        .icon{
+        display: flex;
+        justify-content: space-evenly;
+        margin-top: 30px;
+        font-size: 30px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="nav">
+        <h1 class="logo">VIVO</h1>
+        <div class="navcontent">
+            <ul>
+                <li>Home</li>
+                <li>Product</li>
+                <li>E-Store</li>
+                <li>Vivo Exclusive Store</li>
+                <li>Community</li>
+                <li>Support</li>
+                <li>Funtouch OS</li>
+                <li>Expore Vivo</li>
+                <li>IQOO</li>
+            </ul>
+        </div>
+        <div class="bar">
+            <input class="search" type="text" placeholder="search"><br>
+            <button>👤</button>
+        </div>
+    </div>
+    <div>
+        <a href=""><img src="images/vivo v100.jpg" alt=""></a>
+    </div>
+
+    <div class="square">
+        <div class="one">
+            <p>Vivo smartphones</p> <img src="images/phone6.webp" alt="">
+        </div>
+
+        <div class="one">
+            <p>Student program</p> <img src="images/phone7.webp" alt="">
+        </div>
+
+        <div class="one">
+            <p>Exchange program</p> <img src="images/phone8.webp" alt="">
+        </div>
+
+        <div class="one">
+            <p>Vivo live</p> <img src="images/phone9.webp" alt="">
+        </div>
+    </div>
+    <div class="box">
+        <h3>T Series</h3><br><br><br>
+        <img style="width: 1000px; height: 500px; border-radius: 40px;" src="images/phone000.webp" alt="">
+    </div>
+    <div class="twohead">
+        <h1 style="font-size: large;">V Series</h1>
+        <div class="two">
+            <img style="border-radius: 40px;" src="images/111.webp" alt="">
+            <img style="border-radius: 40px;" src="images/1111.webp" alt="">
+        </div>
+    </div>
+    <div style="margin: 50px;">
+        <h1 style="text-align: center; margin-bottom: 50px;">It's my style</h1>
+        <div class="sheet">
+            <div>
+                <img src="images/slide1.webp" alt="">
+                <h1>Y400 Pro 5G</h1>
+                <p>8Gb+128Gb Freestyle</p>
+                <p>₹ 12,999.00</p>
+            </div>
+            <div>
+                <img src="images/slide2.webp" alt="">
+                <h1>Y300 5G</h1>
+                <p>8Gb+128Gb Phonton</p>
+                <p>₹ 26,999.00</p>
+            </div>
+            <div>
+                <img src="images/slide3.webp" alt="">
+                <h1>Y19 5G</h1>
+                <p>4Gb+128Gb titanium</p>
+                <p>₹ 21,999.00</p>
+            </div>
+            <div>
+                <img src="images/slide4.webp" alt="">
+                <h1>Y19e 5G</h1>
+                <p>4Gb+128Gb Titanium</p>
+                <p>₹ 24,999.00</p>
+            </div>
+        </div>
+    </div>
+    <div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+
+    </div>
+    <div class="total">
+        <div class="clr">
+            <div>
+                <h4>Popular Links</h4>
+                <div class="order">
+                    <ul class="li">
+                        <li><a href=""> X20 pro</a><br></li>
+                        <li><a href=""> X200</a><br></li>
+                        <li><a href=""> v50</a><br></li>
+                        <li><a href=""> v50e</a><br></li>
+                        <li><a href=""> T4x 5G</a><br></li>
+                        <li><a href=""> All Models </a><br></li>
+                        <li><a href=""> vivo ZEISS co-engineered Imaging</a><br></li>
+                        <li><a href=""> vivo exclusive store</a><br></li>
+                    </ul>
+                </div>
+            </div>
+            <div>
+                <h4>Purchase Onnline</h4>
+                <div class="order">
+                    <ul class="li">
+                        <li><a href=""> E-store</a><br></li>
+                        <li><a href=""> Buy Phones</a><br></li>
+                        <li><a href=""> Buy accesories</a><br></li>
+                        <li><a href=""> My orders</a><br></li>
+                        <li><a href=""> Privacy terms for E-store</a><br></li>
+                        <li><a href=""> Privacy Terms and Policies</a><br></li>
+
+                    </ul>
+                </div>
+            </div>
+            <div>
+                <h4>Support</h4>
+                <div class="order">
+                    <ul class="li">
+                        <li><a href="">FAQs</a><br></li>
+                        <li><a href="">Service Senter</a><br></li>
+                        <li><a href="">Funtouch OS</a><br></li>
+                        <li><a href="">IMEI Authentication</a><br></li>
+                        <li><a href="">Query of Spare Parts Price</a><br></li>
+                        <li><a href="">System Upddate</a><br></li>
+                        <li><a href="">Write to CEO</a><br></li>
+                        <li><a href="">Privacy Statement for Customer Service</a><br></li>
+                    </ul>
+                </div>
+            </div>
+            <div>
+            </div>
+            <div>
+                <h4>About Vivo</h4>
+                <div class="order">
+                    <ul class="li">
+                        <li><a href=""> E-waste Management</a><br></li>
+                        <li><a href=""> Careers at vivo</a><br></li>
+                        <li><a href=""> Terms and Conditions</a><br></li>
+                        <li><a href=""> Investor Information</a><br></li>
+                        <li><a href=""> Equal Opportunity Policy</a><br></li>
+                        <li><a href=""> About Us</a><br></li>
+                        <li><a href=""> Newsroom</a><br></li>
+                        <li><a href=""> Privacy Policy</a><br></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="class">
+            <h4>Chat With Us</h4>
+            <ul class="li">
+                <li>24/7 <h4>7411-7415-85699</h4>
+                </li>
+                <li>24/7 <h4>8966-8523-9647</h4>
+                </li>
+                <li>24/7(Only for X-Service Customer) <h4>7896-7456-9832</h4>
+                </li>
+                <li><a href="">Email us(Replay in 24/7)</a></li>
+                <li>Follow us</li>
+                <div class="icon">
+                    <a href=""><i class="fab fa-facebook-f"></i></a>
+                    <a href=""><i class="fa-brands fa-instagram"></i></a>
+                    <a href=""><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+            </ul>
+        </div>
+    </div>
+</body>
+
+</html>

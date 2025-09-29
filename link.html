@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Playwrite+AU+QLD:wght@100..400&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            font-family: "Roboto Condensed", sans-serif;
+        }
+
+        body {
+            width: 100%;
+            overflow-x: hidden;
+        }
+
+        .nav {
+            display: flex;
+            justify-content: space-evenly;
+            background-color: rgb(255, 255, 255);
+            padding: 10px;
+            width: 100%;
+            position: fixed;
+        }
+
+        .logo {
+            letter-spacing: 5px;
+            font-family: "Oswald", sans-serif;
+        }
+
+        .navcontent>ul {
+            display: flex;
+            list-style: none;
+            justify-content: space-between;
+            gap: 50px;
+            margin-top: 16px;
+
+        }
+
+        .navcontent>ul>li:hover {
+            color: rgb(116, 161, 161);
+            cursor: pointer;
+
+        }
+
+        .bar {
+            display: flex;
+            gap: 20px;
+        }
+
+        button {
+            border: none;
+            background: none;
+        }
+
+        .search {
+            border-radius: 50px;
+            text-align: center;
+        }
+
+        button:hover {
+            cursor: pointer;
+        }
+
+        img {
+            width: 100%;
+            margin-top: 30px;
+        }
+
+        .second {
+            margin: 20px;
+
+            text-align: center;
+        }
+
+        .second>h1 {
+            color: rgb(189, 187, 71);
+            font-size: 70px;
+
+        }
+
+        .third {
+            margin: 20px;
+            text-align: center;
+        }
+
+        .third>h2 {
+            color: rgb(188, 188, 86);
+            font-size: 70px;
+        }
+
+        
+        .form{
+            /* display: inline-block; */
+            margin: 40px 500px 20px 500px;
+            text-align: center;
+            border: 2px gray solid;
+            border-radius: 30px;
+            padding: 30px;
+        }
+        
+    </style>
+</head>
+
+<body>
+
+    <div class="nav">
+        <h1 class="logo">VIVO</h1>
+        <div class="navcontent">
+            <ul>
+                <li>Home</li>
+                <li>Product</li>
+                <li>E-Store</li>
+                <li>Vivo Exclusive Store</li>
+                <li>Community</li>
+                <li>Support</li>
+                <li>Funtouch OS</li>
+                <li>Expore Vivo</li>
+                <li>IQOO</li>
+            </ul>
+        </div>
+        <div class="bar">
+            <input class="search" type="text" placeholder="search"><br>
+            <button>👤</button>
+        </div>
+    </div>
+    <div>
+        <img src="images/vivo v60.jpg">
+    </div>
+    <div>
+        <div class="second">
+            <h2 style="font-size: 40px;">Slim Profile</h2><br>
+            <h1>Comfort that last</h1><br>
+            <p style="color: rgb(134, 131, 131); font-size: 25px;">Elegant, sleek, and compact. Even after hours of use,
+                it feels easier on your hand.</p>
+        </div>
+        <div>
+            <img src="images/slim1.png.webp" alt="">
+        </div>
+    </div>
+    <div>
+        <div class="third">
+            <h3 style="font-size: 40px;">Equal-Depth Quad Curved Screen</h3><br>
+            <h2>Infinity Viewing <br> Experience.</h2><br>
+            <p style="color:rgb(134, 131, 131); font-size: 25px;">Every edge is shaped to fit your hand. It feels just
+                right, every time you pick it up.</p>
+        </div>
+        <div>
+            <video src="images/vivo video.webm" width="1600px"></video>
+        </div>
+    </div>
+    <div class="form">
+        <h2 style="margin-bottom: 50px; color: brown;">Stay in the Know</h2>
+        <form action="https://httpbin.org/post" method="post" class="form1">
+            <label for="name">NAME</label><br>
+            <input type="text" id="name" name="name" required><br><br>
+
+            <label for="phone">Phone</label><br>
+            <input type="number" id="phone" name="Phone" required><br><br>
+
+            <label for="email">EMAIL:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <div class="consent">
+                <input type="checkbox" id="agree" name="agree">
+                <label for="agree">
+                    I understand and agree that vivo will collect and use the above data to contact me and send product
+                    information notice according to
+                    <a href="#">Privacy Terms for Notice Service</a>.
+                </label>
+            </div>
+
+            <button type="submit" class="submit-button" disabled style="padding: 5px; margin-top: 10px; color: black;">Submit</button>
+
+        </form>
+    </div>
+    </div>
+
+
+
+
+</body>
+
+</html>

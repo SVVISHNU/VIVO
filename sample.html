@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background-color: cornflowerblue;
+        }
+
+        .boxs {
+            gap: 10px;
+            display: flex;
+            position: relative;
+        }
+
+        .box1 {
+            height: 150px;
+            width: 150px;
+            background-color: white;
+            border-radius: 30%;
+            position: absolute;
+            animation-name: animation;
+            animation-delay: 0s;
+            animation-duration: 5s;
+            animation-iteration-count: infinite;
+
+        }
+        .box2 {
+            height: 150px;
+            width: 150px;
+            background-color: white;
+            border-radius: 30%;
+            position: absolute;
+            animation-name: animation;
+            animation-delay: 1s;
+            animation-duration: 5s;
+            animation-iteration-count: infinite;
+
+        }
+        .box3 {
+            height: 150px;
+            width: 150px;
+            background-color: white;
+            border-radius: 30%;
+            position: absolute;
+            animation-name: animation;
+            animation-delay: 3s;
+            animation-duration: 5s;
+            animation-iteration-count: infinite;
+
+        }
+        .box4 {
+            height: 150px;
+            width: 150px;
+            background-color: white;
+            border-radius: 30%;
+            position: absolute;
+            animation-name: animation;
+            animation-delay: 4s;
+            animation-duration: 5s;
+            animation-iteration-count: infinite;
+
+        }
+
+
+
+        @keyframes animation {
+            0% {
+                top: 0;
+                left: 0;
+            }
+
+            25% {
+                top: 570px;
+                left: 0;
+            }
+
+            50% {
+                top: 570px;
+                left: 600px;
+            }
+
+            75% {
+                top: 0;
+                left: 600px;
+            }
+
+            100% {
+                top: 0;
+                left: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="boxs">
+        <div class="box1"></div>
+        <div class="box2"></div>
+        <div class="box3"></div>
+        <div class="box4"></div>
+    </div>
+</body>
+
+</html>

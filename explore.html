@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Vivo</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Roboto Condensed", sans-serif;
+        }
+
+        body {
+            width: 100%;
+            overflow-x: hidden;
+        }
+
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #fff;
+            padding: 10px 30px;
+            width: 100%;
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 10;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .logo {
+            letter-spacing: 5px;
+            font-family: "Oswald", sans-serif;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .navcontent ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        .navcontent ul li {
+            font-size: 16px;
+            cursor: pointer;
+            transition: color 0.3s ease;
+        }
+
+        .navcontent ul li:hover {
+            color: rgb(116, 161, 161);
+        }
+
+        .bar {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .search {
+            padding: 5px 15px;
+            border-radius: 20px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            border: none;
+            background: none;
+            font-size: 20px;
+            cursor: pointer;
+        }
+
+        .background {
+            background-image: url('images/banner-pc.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 600px;
+            width: 100%;
+            padding-top: 120px;
+            /* Space for fixed nav */
+            color: white;
+            text-align: center;
+        }
+
+        .background h1 {
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+
+        .background p {
+            font-size: 18px;
+            line-height: 1.5;
+        }
+
+        .header {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .last {
+            display: flex;
+        }
+
+        .letter {
+            text-align: start;
+            display: inline-block;
+            justify-content: center;
+            padding-top: 170px;
+            margin: 40px;
+        }
+
+        .section {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 10px;
+
+        }
+
+        .img1,
+        .img2,
+        .img3 {
+            text-align: start;
+            margin: 30px;
+            background-color: rgb(234, 237, 236);
+            border-radius: 20px;
+        }
+
+        .order {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 20px;
+        }
+
+        .order1,
+        .order2 {
+            text-align: center;
+            margin: 30px;
+            background-color: rgb(234, 237, 236);
+            border-radius: 20px;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="nav">
+        <h1 class="logo">VIVO</h1>
+        <div class="navcontent">
+            <ul>
+                <li>Home</li>
+                <li>Product</li>
+                <li>E-Store</li>
+                <li>Vivo Exclusive Store</li>
+                <li>Community</li>
+                <li>Support</li>
+                <li>Funtouch OS</li>
+                <li>Explore Vivo</li> <!-- Fixed typo -->
+                <li>IQOO</li>
+            </ul>
+        </div>
+        <div class="bar">
+            <input class="search" type="text" placeholder="Search">
+            <button title="User Profile">👤</button>
+        </div>
+    </div>
+
+    <div class="background">
+        <h1>Enjoy the Extraordinary</h1>
+        <p>Create extraordinary for consumers with technology and <br> fashion at all times</p>
+    </div>
+    <div class="header">
+        <h1 style="color: rgb(217, 162, 44); font-size: 60px;"> Press Centre </h1>
+
+        <h3 style="font-size: 20px; margin-top: 10px;">Get up-to-date news from vivo.</h3>
+    </div>
+    <div class="last">
+        <div>
+            <img src="images/banner 2.jpg" width="900px" height="500px" alt="banner"
+                style="margin: 50px; border-radius: 30px;">
+        </div>
+        <div class="letter">
+            <p>Vivo Y100 brings vivo's innovative color-changing technolology,offers a perfect combination of art and
+                technology.The smartphones comes with 64 MP OIS Anti-sha..etc</p>
+            <p style="font-size: 30px;">vivo Launches Y100 the first premium</p><br><br><br><br>
+            <p>National,February 16,2023</p>
+        </div>
+    </div>
+    <section class="section">
+        <div class="img1">
+            <img src="images/banner3.jpg" alt="" width="450px" height="300px"><br><br>
+            <p>vivo launches the premium V27 series in India, packed with flagship-grade</p><br>
+            <p>New Delhi, March 01, 2023</p>
+        </div>
+        <div class="img2">
+            <img src="images/banner4.jpg" alt="" width="450px" height="300px"><br><br>
+            <p>vivo working towards enabling seamless 5G experience - Highest ranked</p><br>
+            <p>New Delhi, October 18, 2022</p>
+        </div>
+        <div class="img3">
+            <img src="images/banner5.jpg" alt="" width="450px" height="300px"><br><br>
+            <p>vivo launches vivo Ignite Initiative – provides platform for 8 - 12 grade</p><br>
+            <p>New Delhi, September 26, 2022</p>
+        </div>
+    </section>
+    <section class="order">
+        <div class="order1">
+            <img src="images/bannefr6.png" alt="" width="600px"><br><br>
+            <h1>Life at vivo</h1><br>
+            <p style="font-size: 12px;">vivo provides space and resources for employees to grow and develop.</p>
+        </div>
+        <div class="order2">
+            <img src="images/banner7.png" alt="" width="600px"><br><br>
+            <h1>Empower Your Future</h1><br>
+            <p style="font-size: 12px;">Work with talented people around the world and we provide customized training
+                for your career development.</p>
+        </div>
+    </section>
+</body>
+
+</html>
